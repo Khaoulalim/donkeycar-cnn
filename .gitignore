@@ -1,0 +1,24 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Données collectées (trop lourdes pour GitHub : ~24 000 images)
+data/
+camera/
+camera_b.png
+
+# Simulateur (exécutable téléchargeable séparément)
+DonkeySimWin/
+
+# Modèles entraînés (lourds, à partager autrement si besoin)
+*.pt
+*.pth
+*.h5
+
+# Fichiers Windows / éditeur
+Thumbs.db
+desktop.ini
+.vscode/
+~$*.docx

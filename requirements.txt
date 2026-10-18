@@ -1,0 +1,3 @@
+numpy
+pillow
+https://github.com/tawnkramer/gym-donkeycar/archive/refs/heads/master.zip
