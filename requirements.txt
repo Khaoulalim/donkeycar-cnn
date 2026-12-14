@@ -1,3 +1,14 @@
+# Collecte et conduite autonome
 numpy
 pillow
+onnxruntime
 https://github.com/tawnkramer/gym-donkeycar/archive/refs/heads/master.zip
+
+# Analyse des données (notebooks)
+pandas
+matplotlib
+
+# Entraînement, benchmarks et export ONNX (bench_cnn.py, bench_onnx.py, notebooks)
+# PyTorch (version CPU) à installer séparément :
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+onnx
