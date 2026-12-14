@@ -22,3 +22,15 @@ Thumbs.db
 desktop.ini
 .vscode/
 ~$*.docx
+data.zip
+
+NeuroDrive/
+data_jpg/
+data_multi/
+lidar_test/
+runs/
+*.zip
+*.pdf
+*.pt
+*.pth
+Task 2 - Model Answer - EDA (2).ipynb
